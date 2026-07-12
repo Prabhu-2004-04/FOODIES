@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Foodies Offers - Grab flat 50% OFF, free delivery coupons, buy one get one free deals, and weekend special discount codes.">
+    <title>Foodies - Offers & Discounts</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Style Sheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         NAVIGATION HEADER
+         ========================================== -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo" id="header-logo">
+                <i class="fas fa-utensils logo-icon"></i>
+                Foodies<span>.</span>
+            </a>
+            
+            <nav class="nav-menu" id="navigation-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="offers.html" class="nav-link active">Offers</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="cart-icon-btn" id="cart-drawer-trigger" aria-label="Open Shopping Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="menu-toggle" id="mobile-menu-trigger" aria-label="Toggle Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         OFFERS HERO SECTION
+         ========================================== -->
+    <section class="contact-hero" style="background-image: linear-gradient(rgba(31, 41, 55, 0.75), rgba(31, 41, 55, 0.75)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80');">
+        <h1>Promotions & Vouchers</h1>
+        <p>Apply these special voucher codes at checkout to enjoy mouthwatering meals at heavily discounted prices.</p>
+    </section>
+
+    <!-- ==========================================
+         DETAILED VOUCHERS GRID
+         ========================================== -->
+    <section class="offers-page-sec">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Coupon Codes</span>
+                <h2 class="section-title">Claim Your Delicious Discounts</h2>
+                <p class="section-subtitle">Simply copy any code below and paste it during payment processing to activate the promotion.</p>
+            </div>
+
+            <div class="offers-grid grid-responsive">
+                <!-- Offer 1: WELCOME50 -->
+                <div class="offer-card">
+                    <span class="offer-badge">First Order Only</span>
+                    <div class="offer-icon-wrapper">
+                        <i class="fas fa-percent"></i>
+                    </div>
+                    <h3>Flat 50% OFF</h3>
+                    <p class="offer-desc">Get a whopping 50% discount on your very first order with us. Valid for new users only on order values up to $30.</p>
+                    <div class="offer-code">
+                        Code: <span>WELCOME50</span>
+                        <i class="far fa-copy copy-btn" title="Copy Code"></i>
+                    </div>
+                    <a href="menu.html" class="btn btn-primary" style="width:100%;">Order Now</a>
+                </div>
+
+                <!-- Offer 2: FREEDEL -->
+                <div class="offer-card">
+                    <span class="offer-badge">Min Order $20</span>
+                    <div class="offer-icon-wrapper">
+                        <i class="fas fa-shipping-fast" style="color: var(--secondary-color);"></i>
+                    </div>
+                    <h3>Free Home Delivery</h3>
+                    <p class="offer-desc">Forget delivery charges! Enjoy zero delivery fee on any order exceeding $20 from restaurants in your region.</p>
+                    <div class="offer-code">
+                        Code: <span>FREEDEL</span>
+                        <i class="far fa-copy copy-btn" title="Copy Code"></i>
+                    </div>
+                    <a href="menu.html" class="btn btn-primary" style="width:100%;">Order Now</a>
+                </div>
+
+                <!-- Offer 3: BOGOFOOD -->
+                <div class="offer-card">
+                    <span class="offer-badge">Buy 1 Get 1</span>
+                    <div class="offer-icon-wrapper">
+                        <i class="fas fa-hamburger" style="color: var(--accent-color);"></i>
+                    </div>
+                    <h3>Buy One Get One Free</h3>
+                    <p class="offer-desc">Order any medium pizza or gourmet double burger combo and receive a second duplicate item completely free.</p>
+                    <div class="offer-code">
+                        Code: <span>BOGOFOOD</span>
+                        <i class="far fa-copy copy-btn" title="Copy Code"></i>
+                    </div>
+                    <a href="menu.html" class="btn btn-primary" style="width:100%;">Order Now</a>
+                </div>
+
+                <!-- Offer 4: WEEKEND30 -->
+                <div class="offer-card">
+                    <span class="offer-badge">Fri - Sun Only</span>
+                    <div class="offer-icon-wrapper">
+                        <i class="fas fa-calendar-day" style="color: var(--error-color);"></i>
+                    </div>
+                    <h3>Weekend Special</h3>
+                    <p class="offer-desc">Treat yourself over the weekend! Grab a sweet 30% flat discount on all items ordered between Friday night and Sunday midnight.</p>
+                    <div class="offer-code">
+                        Code: <span>WEEKEND30</span>
+                        <i class="far fa-copy copy-btn" title="Copy Code"></i>
+                    </div>
+                    <a href="menu.html" class="btn btn-primary" style="width:100%;">Order Now</a>
+                </div>
+
+                <!-- Offer 5: CHINESE20 -->
+                <div class="offer-card">
+                    <span class="offer-badge">Chinese Food</span>
+                    <div class="offer-icon-wrapper">
+                        <i class="fas fa-bowl-food" style="color: #6366f1;"></i>
+                    </div>
+                    <h3>Chinese Festival</h3>
+                    <p class="offer-desc">Love wok noodles, spring rolls, and dumplings? Save flat 20% on any food item from the Chinese category.</p>
+                    <div class="offer-code">
+                        Code: <span>CHINESE20</span>
+                        <i class="far fa-copy copy-btn" title="Copy Code"></i>
+                    </div>
+                    <a href="menu.html" class="btn btn-primary" style="width:100%;">Order Now</a>
+                </div>
+
+                <!-- Offer 6: DRINKFREE -->
+                <div class="offer-card">
+                    <span class="offer-badge">Min Order $15</span>
+                    <div class="offer-icon-wrapper">
+                        <i class="fas fa-glass-water" style="color: #ec4899;"></i>
+                    </div>
+                    <h3>Free Mocktail / Drink</h3>
+                    <p class="offer-desc">Add a refreshing beverage to your meal. Get a complimentary cold mango lassi or iced caramel macchiato.</p>
+                    <div class="offer-code">
+                        Code: <span>DRINKFREE</span>
+                        <i class="far fa-copy copy-btn" title="Copy Code"></i>
+                    </div>
+                    <a href="menu.html" class="btn btn-primary" style="width:100%;">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-utensils logo-icon"></i>
+                    Foodies<span>.</span>
+                </a>
+                <p class="footer-desc">Foodies is a premium digital platform delivering delicious meals, fresh groceries, and beverages straight from your local neighborhood eateries in under 30 minutes.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-box">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links-box">
+                <h3 class="footer-title">Support</h3>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Help Center</a></li>
+                    <li><a href="about.html">Our Chefs</a></li>
+                    <li><a href="offers.html">Latest Deals</a></li>
+                    <li><a href="about.html">Privacy Policy</a></li>
+                    <li><a href="about.html">Terms of Service</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact-box">
+                <h3 class="footer-title">Contact Info</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123, 100 Feet Rd, Indiranagar, Bengaluru, Karnataka 560038</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 99999 99999</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>support@foodies.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Foodies Inc. All rights reserved. Designed for young front-end developers.</p>
+            <div class="footer-bottom-links">
+                <a href="about.html">Privacy</a>
+                <a href="about.html">Terms</a>
+                <a href="about.html">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         SCROLL TO TOP BUTTON
+         ========================================== -->
+    <div class="scroll-top" id="scroll-to-top-btn" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- ==========================================
+         SHOPPING CART DRAWER
+         ========================================== -->
+    <div class="cart-drawer-overlay" id="drawer-overlay">
+        <div class="cart-drawer">
+            <div class="cart-drawer-header">
+                <h3>Shopping Cart (<span class="cart-badge">0</span>)</h3>
+                <button class="cart-close-btn" id="close-drawer" aria-label="Close Shopping Cart"><i class="fas fa-times"></i></button>
+            </div>
+            
+            <div class="cart-drawer-body">
+                <!-- Cart Items will be dynamically loaded here by script.js -->
+            </div>
+            
+            <div class="cart-drawer-footer">
+                <div class="cart-total-box">
+                    <span>Subtotal:</span>
+                    <span class="total-price">$0.00</span>
+                </div>
+                <button class="btn btn-primary cart-checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Foodies Menu - Explore our wide range of delicious pizzas, burgers, biryanis, Chinese, South Indian dishes, desserts, and drinks.">
+    <title>Foodies - Explore Our Menu</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Style Sheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         NAVIGATION HEADER
+         ========================================== -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo" id="header-logo">
+                <i class="fas fa-utensils logo-icon"></i>
+                Foodies<span>.</span>
+            </a>
+            
+            <nav class="nav-menu" id="navigation-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link active">Menu</a>
+                <a href="offers.html" class="nav-link">Offers</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="cart-icon-btn" id="cart-drawer-trigger" aria-label="Open Shopping Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="menu-toggle" id="mobile-menu-trigger" aria-label="Toggle Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         MENU SECTION
+         ========================================== -->
+    <section class="menu-page-sec" style="margin-top: 80px;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Freshly Prepared</span>
+                <h1 class="section-title">Our Delicious Menu</h1>
+                <p class="section-subtitle">Browse, filter, and choose from our curated 12 signature dishes crafted by culinary experts.</p>
+            </div>
+
+            <!-- Search & Filters -->
+            <div class="menu-search-bar">
+                <div class="search-input-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="menu-search" placeholder="Search delicious food item..." aria-label="Search food item">
+                </div>
+            </div>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="pizza">Pizza</button>
+                <button class="filter-btn" data-category="burger">Burger</button>
+                <button class="filter-btn" data-category="biryani">Biryani</button>
+                <button class="filter-btn" data-category="chinese">Chinese</button>
+                <button class="filter-btn" data-category="south-indian">South Indian</button>
+                <button class="filter-btn" data-category="desserts">Desserts</button>
+                <button class="filter-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid grid-responsive">
+                <!-- Card 1 -->
+                <div class="food-card" data-category="pizza">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-fire"></i> Best Seller</span>
+                        <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&w=600&q=80" alt="Margherita Pizza" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Margherita Pizza</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <p class="food-desc">Classic mozzarella cheese and tomato sauce on fresh basil dough baked in brick ovens.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$12.99</span>
+                            <button class="add-to-cart-btn" data-id="menu-1" data-name="Margherita Pizza" data-price="12.99" data-image="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&w=600&q=80" aria-label="Add Margherita Pizza to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="food-card" data-category="burger">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-fire"></i> Trending</span>
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Double Cheese Burger" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Double Cheese Burger</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.7</span>
+                        </div>
+                        <p class="food-desc">Two juicy grilled beef patties stacked with double cheddar cheese, fresh lettuce, and signature burger sauce.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$8.99</span>
+                            <button class="add-to-cart-btn" data-id="menu-2" data-name="Double Cheese Burger" data-price="8.99" data-image="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" aria-label="Add Double Cheese Burger to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="food-card" data-category="biryani">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-crown"></i> Chef's Choice</span>
+                        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80" alt="Royal Chicken Biryani" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Royal Chicken Biryani</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <p class="food-desc">Traditional aromatic basmati rice layered with slow-cooked marinated chicken and Mughal house spices.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$14.99</span>
+                            <button class="add-to-cart-btn" data-id="menu-3" data-name="Royal Chicken Biryani" data-price="14.99" data-image="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80" aria-label="Add Royal Chicken Biryani to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="food-card" data-category="chinese">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-leaf"></i> Veg</span>
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Veg Spring Rolls" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Veg Spring Rolls</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="food-desc">Crisp golden-fried rolls packed with seasoned stir-fried cabbage, carrots, and sweet chili glaze.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$6.49</span>
+                            <button class="add-to-cart-btn" data-id="menu-4" data-name="Veg Spring Rolls" data-price="6.49" data-image="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" aria-label="Add Veg Spring Rolls to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="food-card" data-category="south-indian">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-star"></i> Classic</span>
+                        <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80" alt="Masala Dosa" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Masala Dosa</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <p class="food-desc">Crispy fermented rice crêpe rolled with mildly spiced potato filling, served with samber and chutney.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$7.99</span>
+                            <button class="add-to-cart-btn" data-id="menu-5" data-name="Masala Dosa" data-price="7.99" data-image="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80" aria-label="Add Masala Dosa to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="food-card" data-category="desserts">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-heart"></i> Sweet Delight</span>
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Chocolate Fudge Cake" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Chocolate Fudge Cake</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <p class="food-desc">Moist layers of rich chocolate cake iced with decadent chocolate fudge frosting.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$5.99</span>
+                            <button class="add-to-cart-btn" data-id="menu-6" data-name="Chocolate Fudge Cake" data-price="5.99" data-image="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" aria-label="Add Chocolate Fudge Cake to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="food-card" data-category="drinks">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-coffee"></i> Popular</span>
+                        <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fc9f?auto=format&fit=crop&w=600&q=80" alt="Iced Caramel Macchiato" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Iced Caramel Macchiato</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.6</span>
+                        </div>
+                        <p class="food-desc">Fresh espresso shot with cold milk and sweet buttery caramel drizzle over shaved ice.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$4.49</span>
+                            <button class="add-to-cart-btn" data-id="menu-7" data-name="Iced Caramel Macchiato" data-price="4.49" data-image="https://images.unsplash.com/photo-1570968915860-54d5c301fc9f?auto=format&fit=crop&w=600&q=80" aria-label="Add Iced Caramel Macchiato to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="food-card" data-category="pizza">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-fire"></i> Hot Spicy</span>
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80" alt="Pepperoni Pizza" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Pepperoni Pizza</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <p class="food-desc">Loaded with sliced pepperoni, mozzarella cheese, and signature tomato sauce on a hand-tossed base.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$14.99</span>
+                            <button class="add-to-cart-btn" data-id="menu-8" data-name="Pepperoni Pizza" data-price="14.99" data-image="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80" aria-label="Add Pepperoni Pizza to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="food-card" data-category="burger">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-star"></i> Spicy</span>
+                        <img src="https://images.unsplash.com/photo-1525059696034-4967a8e1dca2?auto=format&fit=crop&w=600&q=80" alt="Crispy Chicken Burger" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Crispy Chicken Burger</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.6</span>
+                        </div>
+                        <p class="food-desc">Super crispy golden-fried chicken breast, mayonnaise, shredded lettuce, and ripe tomatoes.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$9.49</span>
+                            <button class="add-to-cart-btn" data-id="menu-9" data-name="Crispy Chicken Burger" data-price="9.49" data-image="https://images.unsplash.com/photo-1525059696034-4967a8e1dca2?auto=format&fit=crop&w=600&q=80" aria-label="Add Crispy Chicken Burger to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 10 -->
+                <div class="food-card" data-category="biryani">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-thumbs-up"></i> Premium</span>
+                        <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=80" alt="Fragrant Mutton Biryani" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Fragrant Mutton Biryani</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <p class="food-desc">Tender cuts of goat meat slow-cooked with basmati rice, aromatic spices, fresh mint, and cashews.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$16.99</span>
+                            <button class="add-to-cart-btn" data-id="menu-10" data-name="Fragrant Mutton Biryani" data-price="16.99" data-image="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=80" aria-label="Add Fragrant Mutton Biryani to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 11 -->
+                <div class="food-card" data-category="chinese">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-pepper-hot"></i> Spicy wok</span>
+                        <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80" alt="Veg Hakka Noodles" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Veg Hakka Noodles</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="food-desc">Stir-fried noodles wok-tossed with fresh garden vegetables, soy sauce, and Chinese five-spice.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$10.99</span>
+                            <button class="add-to-cart-btn" data-id="menu-11" data-name="Veg Hakka Noodles" data-price="10.99" data-image="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80" aria-label="Add Veg Hakka Noodles to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 12 -->
+                <div class="food-card" data-category="drinks">
+                    <div class="food-img-wrapper">
+                        <span class="food-badge"><i class="fas fa-star"></i> Summer Special</span>
+                        <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=600&q=80" alt="Mango Lassi" class="food-img">
+                    </div>
+                    <div class="food-info">
+                        <div class="food-info-top">
+                            <h3 class="food-title">Mango Lassi</h3>
+                            <span class="food-rating"><i class="fas fa-star"></i> 4.7</span>
+                        </div>
+                        <p class="food-desc">A refreshing sweet traditional yogurt-based drink flavored with fresh Alphonso mango pulp.</p>
+                        <div class="food-info-bottom">
+                            <span class="food-price">$3.99</span>
+                            <button class="add-to-cart-btn" data-id="menu-12" data-name="Mango Lassi" data-price="3.99" data-image="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=600&q=80" aria-label="Add Mango Lassi to Cart">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-utensils logo-icon"></i>
+                    Foodies<span>.</span>
+                </a>
+                <p class="footer-desc">Foodies is a premium digital platform delivering delicious meals, fresh groceries, and beverages straight from your local neighborhood eateries in under 30 minutes.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-box">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links-box">
+                <h3 class="footer-title">Support</h3>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Help Center</a></li>
+                    <li><a href="about.html">Our Chefs</a></li>
+                    <li><a href="offers.html">Latest Deals</a></li>
+                    <li><a href="about.html">Privacy Policy</a></li>
+                    <li><a href="about.html">Terms of Service</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact-box">
+                <h3 class="footer-title">Contact Info</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123, 100 Feet Rd, Indiranagar, Bengaluru, Karnataka 560038</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 99999 99999</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>support@foodies.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Foodies Inc. All rights reserved. Designed for young front-end developers.</p>
+            <div class="footer-bottom-links">
+                <a href="about.html">Privacy</a>
+                <a href="about.html">Terms</a>
+                <a href="about.html">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         SCROLL TO TOP BUTTON
+         ========================================== -->
+    <div class="scroll-top" id="scroll-to-top-btn" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- ==========================================
+         SHOPPING CART DRAWER
+         ========================================== -->
+    <div class="cart-drawer-overlay" id="drawer-overlay">
+        <div class="cart-drawer">
+            <div class="cart-drawer-header">
+                <h3>Shopping Cart (<span class="cart-badge">0</span>)</h3>
+                <button class="cart-close-btn" id="close-drawer" aria-label="Close Shopping Cart"><i class="fas fa-times"></i></button>
+            </div>
+            
+            <div class="cart-drawer-body">
+                <!-- Cart Items will be dynamically loaded here by script.js -->
+            </div>
+            
+            <div class="cart-drawer-footer">
+                <div class="cart-total-box">
+                    <span>Subtotal:</span>
+                    <span class="total-price">$0.00</span>
+                </div>
+                <button class="btn btn-primary cart-checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="js/script.js"></script>
+</body>
+</html>

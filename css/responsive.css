@@ -1,0 +1,149 @@
+/* ==========================================================================
+   Foodies - Simplified Responsive Media Queries
+   ========================================================================== */
+
+/* ==========================================================================
+   1. Tablets and Mobiles (max-width: 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+    /* Navigation Adjustments */
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 260px;
+        height: 100vh;
+        background-color: var(--white);
+        box-shadow: 4px 0 15px rgba(0, 0, 0, 0.05);
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding: 90px 25px 25px;
+        gap: 20px;
+        z-index: 1000;
+        transition: var(--transition);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-link {
+        font-size: 1rem;
+        width: 100%;
+    }
+
+    /* Hero Section Stacking */
+    .hero {
+        padding-top: 90px;
+        min-height: auto;
+    }
+
+    .hero-slider {
+        min-height: auto;
+    }
+
+    .hero-slide {
+        flex-direction: column-reverse;
+        gap: 30px;
+    }
+
+    .hero-content {
+        flex: 0 0 100%;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .hero-desc {
+        margin: 0 auto 20px;
+    }
+
+    .hero-btns {
+        justify-content: center;
+    }
+
+    .hero-image-wrapper {
+        flex: 0 0 100%;
+    }
+
+    .hero-image {
+        width: 240px;
+        height: 240px;
+    }
+
+    .slider-btn {
+        display: none; /* Hide arrow controls on touch devices */
+    }
+
+    /* Section Subtitles */
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    /* Sub-pages Stacking */
+    .about-intro-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-intro-content {
+        text-align: center;
+    }
+
+    .contact-info-panel { order: 2; }
+    .contact-form-panel { order: 1; }
+}
+
+/* ==========================================================================
+   2. Small Mobiles (max-width: 576px)
+   ========================================================================== */
+@media (max-width: 576px) {
+    section {
+        padding: 50px 0;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-btns .btn {
+        width: 100%;
+    }
+
+    /* Newsletter Stacking */
+    .newsletter-form {
+        flex-direction: column;
+        background: transparent;
+        gap: 10px;
+    }
+
+    .newsletter-form input {
+        background-color: var(--white);
+        border-radius: 30px;
+        padding: 12px;
+        text-align: center;
+    }
+
+    .newsletter-form .btn {
+        width: 100%;
+    }
+
+    /* Form Fields Stacking */
+    .form-group-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .map-container {
+        height: 280px;
+    }
+}
